@@ -13,7 +13,7 @@ Traditional star ratings often mask specific operational issues. This project us
 * **NLP:** spaCy (Lemmatization, Entity extraction), TF-IDF (Vectorization)
 * **ML:** Logistic Regression (optimized for Recall)
 * **Frontend:** Streamlit
-* **Data Storage:** SQLite (for scalable preprocessing)
+* **Data Storage:** SQLite (for scalable preprocessing)git
 
 ## 🧠 Model Performance
 The model is specifically tuned for **Recall on Negative Reviews** to ensure management never misses a customer complaint.
